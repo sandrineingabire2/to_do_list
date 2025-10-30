@@ -8,7 +8,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #BDDDFFC 0%, #88BD 100%);
+  background: linear-gradient(135deg, #BDDDFF 0%, #88BDFF 100%);
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -45,7 +45,7 @@ body {
 .task-input input {
   flex: 1;
   padding: 12px 15px;
-  border: 2px solid #BDDDFFC;
+  border: 2px solid #BDDDFF;
   border-radius: 8px 0 0 8px;
   font-size: 16px;
   outline: none;

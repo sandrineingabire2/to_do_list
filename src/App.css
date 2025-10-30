@@ -34,7 +34,7 @@
 .task-input input {
   flex: 1;
   padding: 12px 15px;
-  border: 2px solid #BDDDFFC;
+  border: 2px solid #BDDDFFC0;
   border-radius: 8px 0 0 8px;
   font-size: 16px;
   outline: none;
