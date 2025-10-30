@@ -1,0 +1,27 @@
+import React, { useState } from 'react';
+
+const TaskInput = ({ onAddTask }) => {
+  const [taskText, setTaskText] = useState('');
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (taskText.trim()) {
+      onAddTask(taskText);
+      setTaskText('');
+    }
+  };
+
+  return (
+    <form className="task-input" onSubmit={handleSubmit}>
+      <input
+        type="text"
+        value={taskText}
+        onChange={(e) => setTaskText(e.target.value)}
+        placeholder="Add a new task..."
+      />
+      <button type="submit">Add</button>
+    </form>
+  );
+};
+
+export default TaskInput;
